@@ -1,4 +1,4 @@
-import { read } from "../utils.js";
+import {read} from "../utils.js";
 
 const data = read();
 
